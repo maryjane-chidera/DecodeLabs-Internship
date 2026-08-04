@@ -1,6 +1,6 @@
 # Project 1: Data Cleaning & Preparation
 
-![Cleaned_Data_Image](Image/Cleaned_Data_Image.png)
+![Raw_and_Cleaned_Data_Image](Image/Raw and Cleaned_Data Image*.png)
 
 ##  Overview
 This project focuses on cleaning and preparing a raw 1,200-order e-commerce dataset for analysis. The goal was to identify data quality issues and resolve them before any downstream analysis could be trusted.
